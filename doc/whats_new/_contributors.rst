@@ -50,9 +50,9 @@
 
 .. _Andreas Müller: https://amueller.github.io/
 
-.. _Matthieu Perrot: http://brainvisa.info/biblio/lnao/en/Author/PERROT-M.html
+.. _Matthieu Perrot: https://web.archive.org/web/20181020043618/http://brainvisa.info/biblio/lnao/en/Author/PERROT-M.html
 
-.. _Jake Vanderplas: https://staff.washington.edu/jakevdp/
+.. _Jake Vanderplas: https://jakevdp.github.io/
 
 .. _Gilles Louppe: https://www.montefiore.ulg.ac.be/~glouppe/
 
