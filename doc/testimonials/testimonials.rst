@@ -148,7 +148,7 @@ Who is using scikit-learn?
     evaluating them. For many of these tasks, we relied on the excellent
     scikit-learn package for Python.
 
-    `Read more <http://blog.evernote.com/tech/2013/01/22/stay-classified/>`_
+    `Read more <https://web.archive.org/web/20180615022150/http://blog.evernote.com/tech/2013/01/22/stay-classified/>`_
 
     .. rst-class:: annotation
 
@@ -416,8 +416,8 @@ Who is using scikit-learn?
       :target: https://www.howaboutwe.com/
 
 
-`PeerIndex <https://www.brandwatch.com/peerindex-and-brandwatch>`_
-------------------------------------------------------------------
+`PeerIndex <https://web.archive.org/web/20170410053407/https://www.brandwatch.com/peerindex-and-brandwatch/>`_
+--------------------------------------------------------------------------------------------------------------
 
 .. div:: sk-text-image-grid-large
 
@@ -440,7 +440,7 @@ Who is using scikit-learn?
   .. div:: image-box
 
     .. image:: images/peerindex.png
-      :target: https://www.brandwatch.com/peerindex-and-brandwatch
+      :target: https://web.archive.org/web/20170410053407/https://www.brandwatch.com/peerindex-and-brandwatch/
 
 
 `DataRobot <https://www.datarobot.com>`_
